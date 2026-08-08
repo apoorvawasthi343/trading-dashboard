@@ -1,0 +1,44 @@
+:root {
+  --bg: #0a0e16;
+  --bg-elev: #0f1420;
+  --panel: #10151f;
+  --panel-2: #141b28;
+  --panel-border: #202939;
+  --grid: #1a2231;
+  --text: #e6ebf5;
+  --text-muted: #7d879b;
+  --text-dim: #5a6478;
+  --up: #16c784;
+  --down: #ea3943;
+  --accent: #3b82f6;
+  --amber: #f5a623;
+  --amber-soft: rgba(245, 166, 35, 0.12);
+
+  --mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo,
+    monospace;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 16px 40px;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
